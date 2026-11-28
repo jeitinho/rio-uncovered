@@ -6,6 +6,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { LocaleLink } from "@/components/i18n/LocaleLink";
+import { ConsentProvider } from "@/components/analytics/ConsentProvider";
 import { LOCALE_HTML_TAG, localeFromPathname, localizedPath, type Locale } from "@/i18n/locale";
 
 const OG_IMAGE =
@@ -138,7 +139,9 @@ function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   return (
     <QueryClientProvider client={queryClient}>
-      <Outlet />
+      <ConsentProvider>
+        <Outlet />
+      </ConsentProvider>
     </QueryClientProvider>
   );
 }

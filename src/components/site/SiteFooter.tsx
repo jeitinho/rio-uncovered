@@ -6,6 +6,7 @@ import { conciergerieUrl } from "@/lib/localize-links";
 import { useLocale } from "@/i18n/locale";
 import { useDict } from "@/i18n/t";
 import { LocaleLink } from "@/components/i18n/LocaleLink";
+import { ManageCookiesLink } from "@/components/analytics/ConsentProvider";
 
 const dict = {
   fr: { tagline: "Le média sur Rio de Janeiro, en sept langues. Conseils, itinéraires, adresses et interviews par des locaux", taglineEm: "passionnés.", media: "Le média", all: "Tous les articles", team: "Notre équipe", manuel: "Manuel Jeitinho", about: "À propos", contact: "Contact", conciergerie: "Conciergerie", rights: "Tous droits réservés." },
@@ -82,7 +83,10 @@ export function SiteFooter() {
       <div className="border-t border-border/60">
         <div className="mx-auto max-w-7xl px-5 md:px-8 py-6 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">
           <p>© {new Date().getFullYear()} Jeitinho — {t.rights}</p>
-          <p className="tracked-caps text-[10px]" lang="pt-BR">Feito com carinho no Rio</p>
+          <div className="flex items-center gap-4">
+            <ManageCookiesLink className="tracked-caps text-[10px] text-muted-foreground hover:text-terracotta transition-colors" />
+            <p className="tracked-caps text-[10px]" lang="pt-BR">Feito com carinho no Rio</p>
+          </div>
         </div>
       </div>
     </footer>
