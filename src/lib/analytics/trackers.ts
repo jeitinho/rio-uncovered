@@ -19,9 +19,10 @@ declare global {
   }
 }
 
-const GA4_ID = import.meta.env.VITE_GA4_ID as string | undefined;
-const META_PIXEL_ID = import.meta.env.VITE_META_PIXEL_ID as string | undefined;
-const TIKTOK_PIXEL_ID = import.meta.env.VITE_TIKTOK_PIXEL_ID as string | undefined;
+// Public measurement IDs (they ship to the browser anyway); env vars override.
+const GA4_ID = (import.meta.env.VITE_GA4_ID as string | undefined) || "G-C5MM8D8Q5Y";
+const META_PIXEL_ID = (import.meta.env.VITE_META_PIXEL_ID as string | undefined) || "1737339117422781";
+const TIKTOK_PIXEL_ID = (import.meta.env.VITE_TIKTOK_PIXEL_ID as string | undefined) || "DC7J6N3C77UEMI1PT63G";
 
 let loaded = false;
 
