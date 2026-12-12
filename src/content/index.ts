@@ -86,6 +86,9 @@ import { article as rockInRio } from "./articles/rock-in-rio-guide";
 import { article as calendrierEvenements } from "./articles/calendrier-evenements-rio";
 import { article as prainhaGrumari } from "./articles/prainha-grumari-plages-sauvages-rio";
 
+// Publication agent — décembre 2026
+import { article as arriverAeroport } from "./articles/arriver-a-rio-aeroport";
+
 export const ARTICLES: Article[] = [
   pagode,
   baileFunk,
@@ -167,6 +170,7 @@ export const ARTICLES: Article[] = [
   rockInRio,
   calendrierEvenements,
   prainhaGrumari,
+  arriverAeroport,
 ];
 
 export function getAllArticles(): Article[] {
