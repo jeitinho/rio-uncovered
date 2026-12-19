@@ -88,6 +88,7 @@ import { article as prainhaGrumari } from "./articles/prainha-grumari-plages-sau
 
 // Publication agent — décembre 2026
 import { article as arriverAeroport } from "./articles/arriver-a-rio-aeroport";
+import { article as copacabanaHauteSaison } from "./articles/copacabana-haute-saison";
 
 export const ARTICLES: Article[] = [
   pagode,
@@ -171,6 +172,7 @@ export const ARTICLES: Article[] = [
   calendrierEvenements,
   prainhaGrumari,
   arriverAeroport,
+  copacabanaHauteSaison,
 ];
 
 export function getAllArticles(): Article[] {
