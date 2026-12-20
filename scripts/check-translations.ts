@@ -38,6 +38,15 @@ function list(where: string, fr: string[], tr: unknown) {
   fr.forEach((f, i) => text(`${where}[${i}]`, f, tr[i]));
 }
 
+// Une traduction est nommée d'après le `slug` de l'article (celui des URL), qui peut différer
+// du nom du fichier français (ex. les-postos.ts → slug "postos-plages-rio").
+const FR_BY_SLUG: Record<string, string> = {};
+for (const f of readdirSync(join(ROOT, "articles")).filter((f) => f.endsWith(".ts"))) {
+  const path = join(ROOT, "articles", f);
+  const { article } = (await import(path)) as { article: Any };
+  FR_BY_SLUG[article.slug] = path;
+}
+
 for (const locale of LOCALES) {
   const dir = join(ROOT, "translations", locale);
   if (!existsSync(dir)) continue;
@@ -51,8 +60,8 @@ for (const locale of LOCALES) {
 
   for (const [slug, m] of Object.entries(meta)) {
     const where = `${locale}/${slug}`;
-    const frPath = join(ROOT, "articles", `${slug}.ts`);
-    if (!existsSync(frPath)) { err(where, "aucun article français avec ce slug"); continue; }
+    const frPath = FR_BY_SLUG[slug];
+    if (!frPath) { err(where, "aucun article français avec ce slug"); continue; }
     if (!bodies.has(slug)) { err(where, "fichier .meta.ts sans fichier de sections"); continue; }
     const { article: fr } = (await import(frPath)) as { article: Any };
     const { sections } = (await import(join(dir, `${slug}.ts`))) as { sections: Any[] };

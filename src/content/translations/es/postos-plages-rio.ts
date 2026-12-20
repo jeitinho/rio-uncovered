@@ -1,4 +1,4 @@
-// Traduction (es) de src/content/articles/les-postos.ts — ne contient que le texte.
+// Traduction (es) de src/content/articles/les-postos.ts (slug postos-plages-rio) — ne contient que le texte.
 import type { SectionTranslation } from "@/content/i18n/articles";
 
 export const sections: SectionTranslation[] = [
