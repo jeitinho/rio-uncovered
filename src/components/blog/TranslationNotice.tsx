@@ -11,6 +11,8 @@ const TEXT: Record<Exclude<Locale, "fr">, { some: (n: number, total: number) => 
   it: { some: (n, total) => `${n} delle nostre ${total} guide sono già disponibili in italiano: le altre sono in fase di traduzione.`, none: "Stiamo traducendo le nostre guide in italiano.", cta: "Leggile in francese" },
   de: { some: (n, total) => `${n} unserer ${total} Guides gibt es bereits auf Deutsch, die übrigen werden gerade übersetzt.`, none: "Unsere Guides werden gerade ins Deutsche übersetzt.", cta: "Auf Französisch lesen" },
   ru: { some: (n, total) => `Уже ${n} из ${total} наших гидов доступны на русском, остальные переводятся.`, none: "Мы переводим наши гиды на русский язык.", cta: "Читать на французском" },
+  nl: { some: (n, total) => `${n} van onze ${total} gidsen zijn al beschikbaar in het Nederlands — de rest wordt nog vertaald.`, none: "We zijn onze gidsen aan het vertalen in het Nederlands.", cta: "Lees ze in het Frans" },
+  no: { some: (n, total) => `${n} av våre ${total} guider er allerede tilgjengelige på norsk – resten er under oversettelse.`, none: "Guidene våre oversettes nå til norsk.", cta: "Les dem på fransk" },
 };
 
 /** Bandeau affiché tant que tous les articles ne sont pas traduits dans la langue de la page. */

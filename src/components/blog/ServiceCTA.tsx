@@ -12,6 +12,8 @@ const dict = {
   it: { eyebrow: "Passa all'azione", title: ", il tuo concierge a Rio.", body: "Il blog ti ispira? Il nostro team organizza il tuo viaggio su misura da", discover: "Scopri" },
   de: { eyebrow: "Jetzt loslegen", title: ", Ihr Concierge in Rio.", body: "Lust bekommen? Unser Team plant Ihre maßgeschneiderte Reise über", discover: "Entdecken" },
   ru: { eyebrow: "От идеи к поездке", title: " — ваш консьерж в Рио.", body: "Вдохновились блогом? Наша команда организует индивидуальную поездку через", discover: "Подробнее" },
+  nl: { eyebrow: "Aan de slag", title: ", je concierge in Rio.", body: "Zin gekregen door de blog? Ons team stelt je reis op maat samen via", discover: "Ontdekken" },
+  no: { eyebrow: "Fra drøm til reise", title: ", din concierge i Rio.", body: "Fått reiselyst av bloggen? Teamet vårt skreddersyr reisen din via", discover: "Oppdag" },
 };
 
 /** `services` est déjà dans la langue de la page (voir localizeArticleMeta). */

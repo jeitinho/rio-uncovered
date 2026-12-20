@@ -2,7 +2,7 @@ import { ChevronRight } from "lucide-react";
 import { useDict } from "@/i18n/t";
 import { LocaleLink } from "@/components/i18n/LocaleLink";
 
-const ARIA = { fr: "Fil d'Ariane", en: "Breadcrumb", es: "Ruta de navegación", pt: "Trilha de navegação", it: "Percorso di navigazione", de: "Brotkrumennavigation", ru: "Навигационная цепочка" };
+const ARIA = { fr: "Fil d'Ariane", en: "Breadcrumb", es: "Ruta de navegación", pt: "Trilha de navegação", it: "Percorso di navigazione", de: "Brotkrumennavigation", ru: "Навигационная цепочка", nl: "Kruimelpad", no: "Brødsmulesti" };
 
 type Crumb = { label: string; to?: "/{-$locale}" | "/{-$locale}/blog" };
 

@@ -10,6 +10,8 @@ const dict = {
   it: { conseil: "Il consiglio Jeitinho", aeviter: "Da evitare", bonasavoir: "Buono a sapersi" },
   de: { conseil: "Der Jeitinho-Tipp", aeviter: "Besser vermeiden", bonasavoir: "Gut zu wissen" },
   ru: { conseil: "Совет Jeitinho", aeviter: "Чего избегать", bonasavoir: "Полезно знать" },
+  nl: { conseil: "De Jeitinho-tip", aeviter: "Niet doen", bonasavoir: "Goed om te weten" },
+  no: { conseil: "Jeitinho-tipset", aeviter: "Unngå", bonasavoir: "Greit å vite" },
 };
 
 export function ConseilJeitinho({ title, children }: { title?: string; children: ReactNode }) {

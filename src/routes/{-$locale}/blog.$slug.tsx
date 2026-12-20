@@ -29,6 +29,8 @@ const dict = {
   it: { by: "Di", prev: "Precedente", next: "Successivo", nextEyebrow: "Da leggere dopo", related: ["Articoli ", "correlati."] },
   de: { by: "Von", prev: "Zurück", next: "Weiter", nextEyebrow: "Als Nächstes lesen", related: ["Ähnliche ", "Artikel."] },
   ru: { by: "Автор:", prev: "Предыдущая", next: "Следующая", nextEyebrow: "Читайте также", related: ["Похожие ", "статьи."] },
+  nl: { by: "Door", prev: "Vorige", next: "Volgende", nextEyebrow: "Lees ook", related: ["Gerelateerde ", "artikelen."] },
+  no: { by: "Av", prev: "Forrige", next: "Neste", nextEyebrow: "Les videre", related: ["Relaterte ", "artikler."] },
 };
 
 export const Route = createFileRoute("/{-$locale}/blog/$slug")({

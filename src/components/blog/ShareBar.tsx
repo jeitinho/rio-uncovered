@@ -11,6 +11,8 @@ const dict = {
   it: { share: "Condividi", on: (n: string) => `Condividi su ${n}`, copy: "Copia il link" },
   de: { share: "Teilen", on: (n: string) => `Auf ${n} teilen`, copy: "Link kopieren" },
   ru: { share: "Поделиться", on: (n: string) => `Поделиться в ${n}`, copy: "Скопировать ссылку" },
+  nl: { share: "Delen", on: (n: string) => `Delen op ${n}`, copy: "Link kopiëren" },
+  no: { share: "Del", on: (n: string) => `Del på ${n}`, copy: "Kopier lenken" },
 };
 
 export function ShareBar({ title, url }: { title: string; url: string }) {

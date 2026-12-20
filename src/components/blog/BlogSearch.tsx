@@ -15,6 +15,8 @@ const dict = {
   it: { placeholder: "Cerca una guida, un quartiere, un argomento…", aria: "Cerca nella guida Jeitinho" },
   de: { placeholder: "Guide, Viertel oder Thema suchen…", aria: "Im Jeitinho-Guide suchen" },
   ru: { placeholder: "Найти гид, район, тему…", aria: "Поиск по гиду Jeitinho" },
+  nl: { placeholder: "Zoek een gids, een wijk, een onderwerp…", aria: "Zoeken in de Jeitinho-gids" },
+  no: { placeholder: "Søk etter en guide, en bydel, et tema…", aria: "Søk i Jeitinho-guiden" },
 };
 
 export function BlogSearch({ compact = false }: { compact?: boolean }) {

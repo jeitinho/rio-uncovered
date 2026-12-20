@@ -47,6 +47,18 @@ const dict = {
     refuse: "Отклонить",
     manage: "Управление cookie",
   },
+  nl: {
+    text: "We gebruiken cookies voor bezoekersstatistieken, zodat we begrijpen hoe de blog gelezen wordt. Je kunt ze op elk moment weigeren.",
+    accept: "Accepteren",
+    refuse: "Weigeren",
+    manage: "Cookies beheren",
+  },
+  no: {
+    text: "Vi bruker cookies til besøksstatistikk for å forstå hvordan bloggen blir lest. Du kan når som helst avslå dem.",
+    accept: "Godta",
+    refuse: "Avslå",
+    manage: "Administrer cookies",
+  },
 };
 
 interface ConsentContextValue {

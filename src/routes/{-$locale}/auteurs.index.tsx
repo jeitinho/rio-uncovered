@@ -17,6 +17,8 @@ const SEO: Record<Locale, { title: string; description: string; ogTitle: string;
   it: { title: "Il nostro team — Gli autori del blog Jeitinho", description: "Scopri la redazione di Jeitinho: gente del posto, expat e innamorati di Rio de Janeiro che scrivono il magazine.", ogTitle: "Il nostro team — Jeitinho", ogDescription: "Gente del posto, expat e innamorati di Rio: scopri le firme delle guide e dei racconti di Jeitinho." },
   de: { title: "Unser Team — Die Autorinnen und Autoren des Jeitinho-Blogs", description: "Lernen Sie die Redaktion von Jeitinho kennen: Einheimische, Expats und Rio-Liebhaber, die das Magazin schreiben.", ogTitle: "Unser Team — Jeitinho", ogDescription: "Einheimische, Expats und Rio-Liebhaber: die Menschen hinter den Guides und Geschichten von Jeitinho." },
   ru: { title: "Наша команда — авторы блога Jeitinho", description: "Познакомьтесь с редакцией Jeitinho: местные жители, экспаты и влюблённые в Рио-де-Жанейро авторы журнала.", ogTitle: "Наша команда — Jeitinho", ogDescription: "Местные жители, экспаты и влюблённые в Рио: авторы гидов и историй Jeitinho." },
+  nl: { title: "Ons team — De schrijvers achter de Jeitinho-blog", description: "Maak kennis met de redactie van Jeitinho: locals, expats en Rio de Janeiro-liefhebbers die het magazine schrijven.", ogTitle: "Ons team — Jeitinho", ogDescription: "Locals, expats en Rio-liefhebbers: maak kennis met de schrijvers achter de gidsen en verhalen van Jeitinho." },
+  no: { title: "Teamet vårt — Skribentene bak Jeitinho-bloggen", description: "Bli kjent med redaksjonen i Jeitinho: lokale, utflyttere og Rio de Janeiro-elskere som skriver magasinet.", ogTitle: "Teamet vårt — Jeitinho", ogDescription: "Lokale, utflyttere og Rio-elskere: bli kjent med skribentene bak guidene og historiene i Jeitinho." },
 };
 
 const dict = {
@@ -27,6 +29,8 @@ const dict = {
   it: { eyebrow: "Il nostro team", title: ["Le ", "firme", " di Jeitinho."], lead: "Una redazione franco-brasiliana, divisa tra Rio de Janeiro e Parigi. Sguardi complementari: locale, expat, imprenditrice, fondatore." },
   de: { eyebrow: "Unser Team", title: ["Die ", "Federn", " hinter Jeitinho."], lead: "Eine französisch-brasilianische Redaktion zwischen Rio de Janeiro und Paris. Sich ergänzende Blickwinkel: Einheimische, Expat, Unternehmerin, Gründer." },
   ru: { eyebrow: "Наша команда", title: ["", "Авторы", " Jeitinho."], lead: "Франко-бразильская редакция между Рио-де-Жанейро и Парижем. Взгляды, которые дополняют друг друга: местный житель, экспат, предприниматель, основатель." },
+  nl: { eyebrow: "Ons team", title: ["De ", "schrijvers", " van Jeitinho."], lead: "Een Frans-Braziliaanse redactie, verdeeld over Rio de Janeiro en Parijs. Elkaar aanvullende blikken: local, expat, ondernemer, oprichter." },
+  no: { eyebrow: "Teamet vårt", title: ["", "Skribentene", " i Jeitinho."], lead: "En fransk-brasiliansk redaksjon, delt mellom Rio de Janeiro og Paris. Perspektiver som utfyller hverandre: lokal, utflytter, gründer, grunnlegger." },
 };
 
 export const Route = createFileRoute("/{-$locale}/auteurs/")({

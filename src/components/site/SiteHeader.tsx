@@ -17,6 +17,8 @@ const dict = {
   it: { home: "Home", explore: "Esplora", manuel: "Il Manuel", about: "Chi siamo", contact: "Contatti", all: "Vedi tutti gli articoli →", conciergerie: "Concierge", openMenu: "Apri il menu", closeMenu: "Chiudi il menu" },
   de: { home: "Startseite", explore: "Entdecken", manuel: "Das Manuel", about: "Über uns", contact: "Kontakt", all: "Alle Artikel ansehen →", conciergerie: "Concierge", openMenu: "Menü öffnen", closeMenu: "Menü schließen" },
   ru: { home: "Главная", explore: "Разделы", manuel: "Manuel", about: "О нас", contact: "Контакты", all: "Все статьи →", conciergerie: "Консьерж", openMenu: "Открыть меню", closeMenu: "Закрыть меню" },
+  nl: { home: "Home", explore: "Ontdekken", manuel: "Het Manuel", about: "Over ons", contact: "Contact", all: "Bekijk alle artikelen →", conciergerie: "Concierge", openMenu: "Menu openen", closeMenu: "Menu sluiten" },
+  no: { home: "Hjem", explore: "Utforsk", manuel: "Manuel", about: "Om oss", contact: "Kontakt", all: "Se alle artikler →", conciergerie: "Concierge", openMenu: "Åpne menyen", closeMenu: "Lukk menyen" },
 };
 
 const NAV_LINK = "tracked-caps text-[13px] text-foreground/80 hover:text-terracotta transition-colors";

@@ -15,6 +15,8 @@ const QUOTES: Record<Locale, [string, string]> = {
   it: ["«", "»"],
   de: ["„", "“"],
   ru: ["«", "»"],
+  nl: ["„", "”"],
+  no: ["«", "»"],
 };
 
 export function ArticleBody({ sections, currentSlug }: { sections: Section[]; currentSlug?: string }) {

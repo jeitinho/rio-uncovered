@@ -20,6 +20,8 @@ const ARIA_LABEL: Record<Locale, string> = {
   it: "Scegli la lingua",
   de: "Sprache wählen",
   ru: "Выбрать язык",
+  nl: "Kies een taal",
+  no: "Velg språk",
 };
 
 /** Cible du changement de langue : même page, ou l'accueil du guide si l'article n'est pas encore traduit. */

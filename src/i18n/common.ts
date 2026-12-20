@@ -11,6 +11,8 @@ const ARTICLE_FORMS: Record<Locale, Forms> = {
   it: { one: "articolo", other: "articoli" },
   de: { one: "Artikel", other: "Artikel" },
   ru: { one: "статья", few: "статьи", many: "статей", other: "статьи" },
+  nl: { one: "artikel", other: "artikelen" },
+  no: { one: "artikkel", other: "artikler" },
 };
 
 const RESULT_FORMS: Record<Locale, Forms> = {
@@ -21,6 +23,8 @@ const RESULT_FORMS: Record<Locale, Forms> = {
   it: { one: "risultato", other: "risultati" },
   de: { one: "Ergebnis", other: "Ergebnisse" },
   ru: { one: "результат", few: "результата", many: "результатов", other: "результата" },
+  nl: { one: "resultaat", other: "resultaten" },
+  no: { one: "resultat", other: "resultater" },
 };
 
 function plural(n: number, locale: Locale, forms: Forms): string {
@@ -41,6 +45,8 @@ const READING: Record<Locale, (n: number) => string> = {
   it: (n) => `${n} min di lettura`,
   de: (n) => `${n} Min. Lesezeit`,
   ru: (n) => `${n} мин чтения`,
+  nl: (n) => `${n} min lezen`,
+  no: (n) => `${n} min lesetid`,
 };
 export const readingLabel = (n: number, locale: Locale) => READING[locale](n);
 
@@ -53,6 +59,8 @@ export const CRUMBS: Record<Locale, { home: string; guide: string }> = {
   it: { home: "Home", guide: "La Guida" },
   de: { home: "Startseite", guide: "Der Guide" },
   ru: { home: "Главная", guide: "Гид" },
+  nl: { home: "Home", guide: "De gids" },
+  no: { home: "Hjem", guide: "Guiden" },
 };
 
 /** Nom du guide (titres SEO, flux RSS…). */
@@ -64,6 +72,8 @@ export const GUIDE_NAME: Record<Locale, string> = {
   it: "La Guida Jeitinho",
   de: "Der Jeitinho-Guide",
   ru: "Гид Jeitinho",
+  nl: "De Jeitinho-gids",
+  no: "Jeitinho-guiden",
 };
 
 /** Prix du Manuel affiché sur le blog (même montant que MANUEL_PRICE_EUR côté jeitinho.fr). */
@@ -75,4 +85,6 @@ export const MANUEL_PRICE_LABEL: Record<Locale, string> = {
   it: "30 €",
   de: "30 €",
   ru: "30 €",
+  nl: "€ 30",
+  no: "30 €",
 };

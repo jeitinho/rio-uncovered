@@ -17,6 +17,8 @@ const SEO: Record<Locale, { title: string; description: string; ogTitle: string;
   it: { title: "Chi siamo — Jeitinho, il magazine su Rio de Janeiro", description: "Chi scrive Jeitinho? Una redazione franco-brasiliana divisa tra Rio e Parigi. La nostra linea editoriale e il nostro team.", ogTitle: "Chi siamo — Jeitinho", ogDescription: "Una redazione franco-brasiliana tra Rio e Parigi: la nostra storia, la nostra linea editoriale e le persone che scrivono Jeitinho." },
   de: { title: "Über uns — Jeitinho, das Magazin über Rio de Janeiro", description: "Wer schreibt Jeitinho? Eine französisch-brasilianische Redaktion zwischen Rio und Paris. Unsere redaktionelle Linie und unser Team.", ogTitle: "Über uns — Jeitinho", ogDescription: "Eine französisch-brasilianische Redaktion zwischen Rio und Paris: unsere Geschichte, unsere Linie und die Menschen, die Jeitinho schreiben." },
   ru: { title: "О нас — Jeitinho, журнал о Рио-де-Жанейро", description: "Кто пишет Jeitinho? Франко-бразильская редакция между Рио и Парижем. Наша редакционная политика и команда.", ogTitle: "О нас — Jeitinho", ogDescription: "Франко-бразильская редакция между Рио и Парижем: наша история, принципы и люди, которые пишут Jeitinho." },
+  nl: { title: "Over ons — Jeitinho, het magazine over Rio de Janeiro", description: "Wie schrijft Jeitinho? Een Frans-Braziliaanse redactie tussen Rio en Parijs. Onze redactionele lijn en ons team.", ogTitle: "Over ons — Jeitinho", ogDescription: "Een Frans-Braziliaanse redactie tussen Rio en Parijs: ons verhaal, onze redactionele lijn en de mensen die Jeitinho schrijven." },
+  no: { title: "Om oss — Jeitinho, magasinet om Rio de Janeiro", description: "Hvem skriver Jeitinho? En fransk-brasiliansk redaksjon mellom Rio og Paris. Vår redaksjonelle linje og teamet vårt.", ogTitle: "Om oss — Jeitinho", ogDescription: "En fransk-brasiliansk redaksjon mellom Rio og Paris: historien vår, den redaksjonelle linjen og menneskene som skriver Jeitinho." },
 };
 
 const dict = {
@@ -24,7 +26,7 @@ const dict = {
     eyebrow: "À propos du média", h1: ["Rio, ", "sans filtre", " ni langue de bois."],
     intro: [
       "Jeitinho est né d'une frustration simple : voir des voyageurs débarquer à Rio avec les mêmes trois adresses et repartir sans avoir vraiment rencontré la ville.",
-      "« Jeitinho », en portugais du Brésil, c'est l'art de trouver la manière — la petite ruse, l'astuce d'initié, la façon élégante de résoudre un problème. C'est l'esprit de ce média, publié aujourd'hui en sept langues.",
+      "« Jeitinho », en portugais du Brésil, c'est l'art de trouver la manière — la petite ruse, l'astuce d'initié, la façon élégante de résoudre un problème. C'est l'esprit de ce média, publié aujourd'hui en neuf langues.",
     ],
     teamEyebrow: "Notre équipe", teamTitle: ["Les ", "plumes."], teamLead: "Une rédaction franco-brésilienne, à cheval entre Rio de Janeiro et Paris. Chaque auteur signe ses articles.",
     lineEyebrow: "Ligne éditoriale", lineTitle: ["Notre ", "engagement."],
@@ -38,7 +40,7 @@ const dict = {
     eyebrow: "About the magazine", h1: ["Rio, ", "unfiltered", " and straight-talking."],
     intro: [
       "Jeitinho was born out of a simple frustration: watching travelers land in Rio with the same three addresses and leave without ever really meeting the city.",
-      "In Brazilian Portuguese, “jeitinho” is the art of finding a way — the clever trick, the insider tip, the elegant way around a problem. That's the spirit of this magazine, now published in seven languages.",
+      "In Brazilian Portuguese, “jeitinho” is the art of finding a way — the clever trick, the insider tip, the elegant way around a problem. That's the spirit of this magazine, now published in nine languages.",
     ],
     teamEyebrow: "Our team", teamTitle: ["The ", "writers."], teamLead: "A French-Brazilian newsroom, split between Rio de Janeiro and Paris. Every writer signs their articles.",
     lineEyebrow: "Editorial line", lineTitle: ["Our ", "commitment."],
@@ -52,7 +54,7 @@ const dict = {
     eyebrow: "Sobre el medio", h1: ["Río, ", "sin filtros", " ni rodeos."],
     intro: [
       "Jeitinho nació de una frustración sencilla: ver a viajeros llegar a Río con las mismas tres direcciones y marcharse sin haber conocido de verdad la ciudad.",
-      "En portugués de Brasil, «jeitinho» es el arte de encontrar la manera: el pequeño truco, el consejo de iniciado, la forma elegante de resolver un problema. Ese es el espíritu de este medio, que hoy se publica en siete idiomas.",
+      "En portugués de Brasil, «jeitinho» es el arte de encontrar la manera: el pequeño truco, el consejo de iniciado, la forma elegante de resolver un problema. Ese es el espíritu de este medio, que hoy se publica en nueve idiomas.",
     ],
     teamEyebrow: "Nuestro equipo", teamTitle: ["Las ", "plumas."], teamLead: "Una redacción franco-brasileña, a caballo entre Río de Janeiro y París. Cada autor firma sus artículos.",
     lineEyebrow: "Línea editorial", lineTitle: ["Nuestro ", "compromiso."],
@@ -66,7 +68,7 @@ const dict = {
     eyebrow: "Sobre o veículo", h1: ["O Rio ", "sem filtro", " e sem rodeios."],
     intro: [
       "A Jeitinho nasceu de uma frustração simples: ver viajantes chegando ao Rio com os mesmos três endereços e indo embora sem ter conhecido a cidade de verdade.",
-      "“Jeitinho” é a arte de dar um jeito — a pequena malandragem, a dica de quem conhece, a forma elegante de resolver um problema. Esse é o espírito do veículo, publicado hoje em sete idiomas.",
+      "“Jeitinho” é a arte de dar um jeito — a pequena malandragem, a dica de quem conhece, a forma elegante de resolver um problema. Esse é o espírito do veículo, publicado hoje em nove idiomas.",
     ],
     teamEyebrow: "Nossa equipe", teamTitle: ["Quem ", "escreve."], teamLead: "Uma redação franco-brasileira, dividida entre o Rio de Janeiro e Paris. Cada autor assina seus artigos.",
     lineEyebrow: "Linha editorial", lineTitle: ["Nosso ", "compromisso."],
@@ -80,7 +82,7 @@ const dict = {
     eyebrow: "Il magazine", h1: ["Rio, ", "senza filtri", " né giri di parole."],
     intro: [
       "Jeitinho è nato da una frustrazione semplice: vedere viaggiatori sbarcare a Rio con gli stessi tre indirizzi e ripartire senza aver davvero conosciuto la città.",
-      "In portoghese del Brasile, «jeitinho» è l'arte di trovare il modo: il piccolo stratagemma, la dritta da insider, la soluzione elegante a un problema. È lo spirito di questo magazine, oggi pubblicato in sette lingue.",
+      "In portoghese del Brasile, «jeitinho» è l'arte di trovare il modo: il piccolo stratagemma, la dritta da insider, la soluzione elegante a un problema. È lo spirito di questo magazine, oggi pubblicato in nove lingue.",
     ],
     teamEyebrow: "Il nostro team", teamTitle: ["Le ", "firme."], teamLead: "Una redazione franco-brasiliana, divisa tra Rio de Janeiro e Parigi. Ogni autore firma i propri articoli.",
     lineEyebrow: "Linea editoriale", lineTitle: ["Il nostro ", "impegno."],
@@ -94,7 +96,7 @@ const dict = {
     eyebrow: "Über das Magazin", h1: ["Rio, ", "ungefiltert", " und ehrlich."],
     intro: [
       "Jeitinho entstand aus einem einfachen Ärgernis: zu sehen, wie Reisende mit denselben drei Adressen in Rio landen und wieder abreisen, ohne die Stadt wirklich kennengelernt zu haben.",
-      "„Jeitinho“ ist im brasilianischen Portugiesisch die Kunst, einen Weg zu finden: der kleine Kniff, der Insidertipp, die elegante Lösung für ein Problem. Das ist der Geist dieses Magazins, das heute in sieben Sprachen erscheint.",
+      "„Jeitinho“ ist im brasilianischen Portugiesisch die Kunst, einen Weg zu finden: der kleine Kniff, der Insidertipp, die elegante Lösung für ein Problem. Das ist der Geist dieses Magazins, das heute in neun Sprachen erscheint.",
     ],
     teamEyebrow: "Unser Team", teamTitle: ["Die ", "Federn."], teamLead: "Eine französisch-brasilianische Redaktion zwischen Rio de Janeiro und Paris. Jeder Artikel ist namentlich gezeichnet.",
     lineEyebrow: "Redaktionelle Linie", lineTitle: ["Unser ", "Versprechen."],
@@ -108,7 +110,7 @@ const dict = {
     eyebrow: "О журнале", h1: ["Рио ", "без фильтров", " и без прикрас."],
     intro: [
       "Jeitinho появился из простой досады: смотреть, как путешественники приезжают в Рио с одними и теми же тремя адресами и уезжают, так и не узнав город по-настоящему.",
-      "«Жейтинью» в бразильском португальском — это искусство найти способ: маленькая хитрость, совет знающего человека, изящное решение проблемы. В этом дух журнала, который сегодня выходит на семи языках.",
+      "«Жейтинью» в бразильском португальском — это искусство найти способ: маленькая хитрость, совет знающего человека, изящное решение проблемы. В этом дух журнала, который сегодня выходит на девяти языках.",
     ],
     teamEyebrow: "Наша команда", teamTitle: ["Наши ", "авторы."], teamLead: "Франко-бразильская редакция между Рио-де-Жанейро и Парижем. Каждый автор подписывает свои статьи.",
     lineEyebrow: "Редакционная политика", lineTitle: ["Наши ", "принципы."],
@@ -117,6 +119,34 @@ const dict = {
       "Честное «нет» для нас лучше вежливого «да». Каждая статья подписана: вы всегда знаете, кто её написал, на каком языке и с каким опытом.",
     ],
     write: "Написать нам",
+  },
+  nl: {
+    eyebrow: "Over het magazine", h1: ["Rio, ", "ongefilterd", " en recht voor z'n raap."],
+    intro: [
+      "Jeitinho is ontstaan uit een simpele frustratie: zien hoe reizigers in Rio aankomen met dezelfde drie adressen en weer vertrekken zonder de stad echt te hebben leren kennen.",
+      "In het Braziliaans-Portugees is „jeitinho” de kunst om een manier te vinden: het slimme trucje, de insidertip, de elegante oplossing voor een probleem. Dat is de geest van dit magazine, dat inmiddels in negen talen verschijnt.",
+    ],
+    teamEyebrow: "Ons team", teamTitle: ["De ", "schrijvers."], teamLead: "Een Frans-Braziliaanse redactie, verdeeld over Rio de Janeiro en Parijs. Elke auteur zet zijn of haar naam onder de artikelen.",
+    lineEyebrow: "Redactionele lijn", lineTitle: ["Onze ", "belofte."],
+    line: [
+      "Geen enkele zaak betaalt ons om in onze artikelen te verschijnen. We hebben wel partnerschappen, maar die vermelden we altijd.",
+      "Liever een eerlijk „nee” dan een beleefd „ja”. Elk artikel is ondertekend: je weet altijd wie het schreef, in welke taal en vanuit welke ervaring.",
+    ],
+    write: "Schrijf ons",
+  },
+  no: {
+    eyebrow: "Om magasinet", h1: ["Rio, ", "ufiltrert", " og rett fra levra."],
+    intro: [
+      "Jeitinho ble født av en enkel frustrasjon: å se reisende lande i Rio med de samme tre adressene og reise hjem uten å ha blitt ordentlig kjent med byen.",
+      "På brasiliansk portugisisk er «jeitinho» kunsten å finne en måte: det lille knepet, insidertipset, den elegante løsningen på et problem. Det er ånden i dette magasinet, som i dag kommer ut på ni språk.",
+    ],
+    teamEyebrow: "Teamet vårt", teamTitle: ["Skribentene ", "våre."], teamLead: "En fransk-brasiliansk redaksjon, delt mellom Rio de Janeiro og Paris. Hver skribent signerer sine egne artikler.",
+    lineEyebrow: "Redaksjonell linje", lineTitle: ["Vårt ", "løfte."],
+    line: [
+      "Ingen steder betaler oss for å bli nevnt i artiklene våre. Vi har samarbeid, men de er alltid tydelig merket.",
+      "Vi gir heller et ærlig «nei» enn et høflig «ja». Hver artikkel er signert: du kan alltid se hvem som skrev den, på hvilket språk og med hvilken erfaring.",
+    ],
+    write: "Skriv til oss",
   },
 };
 

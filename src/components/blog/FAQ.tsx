@@ -10,6 +10,8 @@ const TITLE = {
   it: ["Domande ", "frequenti"],
   de: ["Häufige ", "Fragen"],
   ru: ["Частые ", "вопросы"],
+  nl: ["Veelgestelde ", "vragen"],
+  no: ["Ofte stilte ", "spørsmål"],
 };
 
 export function FAQ({ items }: { items: { q: string; a: string }[] }) {

@@ -22,6 +22,8 @@ const SEO: Record<Locale, { title: string; description: string }> = {
   it: { title: "Cerca", description: "Cerca tra le nostre guide, i consigli e i racconti su Rio de Janeiro: quartieri, spiagge, gastronomia, serate, budget e vita pratica." },
   de: { title: "Suche", description: "Durchsuchen Sie unsere Guides, Tipps und Geschichten über Rio de Janeiro: Viertel, Strände, Essen, Ausgehen, Budget und Alltag." },
   ru: { title: "Поиск", description: "Ищите среди наших гидов, советов и историй о Рио-де-Жанейро: районы, пляжи, гастрономия, ночная жизнь, бюджет и быт." },
+  nl: { title: "Zoeken", description: "Zoek in onze gidsen, tips en verhalen over Rio de Janeiro: wijken, stranden, eten, uitgaan, budget en het dagelijks leven." },
+  no: { title: "Søk", description: "Søk i guidene, tipsene og historiene våre om Rio de Janeiro: bydeler, strender, mat, uteliv, budsjett og hverdagsliv." },
 };
 
 const dict = {
@@ -32,6 +34,8 @@ const dict = {
   it: { eyebrow: "Ricerca", title: ["Cerca una ", "guida."], forQuery: (q: string) => `per «${q}»` },
   de: { eyebrow: "Suche", title: ["Einen Guide ", "finden."], forQuery: (q: string) => `für „${q}“` },
   ru: { eyebrow: "Поиск", title: ["Найти ", "гид."], forQuery: (q: string) => `по запросу «${q}»` },
+  nl: { eyebrow: "Zoeken", title: ["Vind een ", "gids."], forQuery: (q: string) => `voor „${q}”` },
+  no: { eyebrow: "Søk", title: ["Finn en ", "guide."], forQuery: (q: string) => `for «${q}»` },
 };
 
 export const Route = createFileRoute("/{-$locale}/blog/recherche")({

@@ -202,4 +202,70 @@ export const AUTHOR_TEXTS: Record<NonDefaultLocale, Record<string, AuthorText>> 
         "Основатель Jeitinho Рафаэл — франко-бразильский предприниматель, продюсер мероприятий, гид на нескольких языках и консьерж, специализирующийся на Рио-де-Жанейро. Он делит время между Рио-де-Жанейро (полгода) и Парижем (полгода), сопровождает путешественников до, во время и после поездки и руководит редакционной политикой издания.",
     },
   },
+  nl: {
+    "equipe-jeitinho": {
+      name: "Het Jeitinho-team",
+      role: "Redactie",
+      bio: "De gezamenlijke redactie van Jeitinho — locals, expats en liefhebbers van Rio de Janeiro.",
+      longBio:
+        "Het Jeitinho-team brengt Franstalige en Braziliaanse medewerkers samen die in Rio wonen. Het team tekent voor de gezamenlijke gidsen, de redactionele updates en de artikelen die met meerdere handen zijn geschreven.",
+    },
+    lili: {
+      role: "De blik van een expat",
+      bio: "Juriste van opleiding, voormalig barvrouw, pas neergestreken in Rio.",
+      longBio:
+        "Lili is juriste van opleiding en voormalig barvrouw, en gooide haar leven volledig om om haar toekomst in het toerisme in Brazilië op te bouwen. Pas neergestreken in Rio de Janeiro deelt ze de blik van een expat die de stad tot in de diepte ontdekt.",
+    },
+    nawal: {
+      role: "De avonturier & levensgenieter",
+      bio: "Gepassioneerde reiziger, dj en ambachtelijk ontwerpster in Rio de Janeiro.",
+      longBio:
+        "Na banen in werving en selectie, in het toerisme en als stewardess reisde Nawal de wereld rond, met een speciale voorliefde voor Latijns-Amerika. Na al die ervaringen besloot ze haar koffers in Brazilië neer te zetten en haar passie voor reizen, ontmoetingen en ontdekkingen om te zetten in echte beroepen.\n\nZe is ook dj en dol op dansen, en maakt ambachtelijke creaties die geïnspireerd zijn op haar reizen en haar dagelijks leven in Rio de Janeiro. In haar artikelen deelt ze een gevoelige, nieuwsgierige en authentieke kijk op Rio de Janeiro, de inwoners, de cultuur en de levenskunst van de stad.",
+    },
+    charline: {
+      role: "De menselijke, authentieke blik",
+      bio: "Ondernemer en moeder, woont in de favela Santa Marta.",
+      longBio:
+        "Charline is ondernemer en moeder, woont al bijna een jaar in de favela Santa Marta en ontwikkelt een vernieuwend project rond Rio. Ze deelt een menselijke, authentieke kijk op de stad en haar inwoners.",
+    },
+    rafael: {
+      role: "Oprichter & hoofdredacteur",
+      bio: "Oprichter van Jeitinho — Frans-Braziliaanse ondernemer, evenementenproducent en meertalige gids.",
+      longBio:
+        "Rafael, oprichter van Jeitinho, is een Frans-Braziliaanse ondernemer, evenementenproducent, meertalige gids en concierge gespecialiseerd in Rio de Janeiro. Hij verdeelt zijn tijd tussen Rio de Janeiro (zes maanden per jaar) en Parijs (zes maanden per jaar), begeleidt reizigers vóór, tijdens en na hun verblijf, en bepaalt de redactionele lijn van het medium.",
+    },
+  },
+  no: {
+    "equipe-jeitinho": {
+      name: "Jeitinho-teamet",
+      role: "Redaksjon",
+      bio: "Jeitinhos felles redaksjon — lokale, expats og folk som elsker Rio de Janeiro.",
+      longBio:
+        "Jeitinho-teamet samler fransktalende og brasilianske bidragsytere som bor i Rio. Teamet står bak de felles guidene, de redaksjonelle oppdateringene og artiklene som er skrevet av flere i fellesskap.",
+    },
+    lili: {
+      role: "Expat-blikket",
+      bio: "Jurist av utdannelse, tidligere bartender, nylig bosatt i Rio.",
+      longBio:
+        "Lili er jurist av utdannelse og tidligere bartender, og snudde helt om på livet sitt for å bygge fremtiden sin innen turisme i Brasil. Nylig bosatt i Rio de Janeiro deler hun blikket til en expat som oppdager byen i dybden.",
+    },
+    nawal: {
+      role: "Eventyreren & livsnyteren",
+      bio: "Lidenskapelig reisende, DJ og håndverksdesigner bosatt i Rio de Janeiro.",
+      longBio:
+        "Etter å ha jobbet med rekruttering, i turistbransjen og som flyvertinne har Nawal reist verden rundt, med en spesiell forkjærlighet for Latin-Amerika. Etter alle disse erfaringene valgte hun å slå seg ned i Brasil og gjøre lidenskapen for reiser, møter med mennesker og oppdagelser til ekte yrker.\n\nHun er også DJ og lidenskapelig opptatt av dans, og lager håndlagde kreasjoner inspirert av reisene og hverdagen sin i Rio de Janeiro. I artiklene sine deler hun et følsomt, nysgjerrig og autentisk blikk på Rio de Janeiro, innbyggerne, kulturen og livskunsten i byen.",
+    },
+    charline: {
+      role: "Det menneskelige, autentiske blikket",
+      bio: "Gründer og mamma, bosatt i favelaen Santa Marta.",
+      longBio:
+        "Charline er gründer og mamma, har bodd i favelaen Santa Marta i nesten et år og utvikler et nyskapende prosjekt rundt Rio. Hun deler et menneskelig og autentisk blikk på byen og innbyggerne.",
+    },
+    rafael: {
+      role: "Grunnlegger & redaksjonssjef",
+      bio: "Grunnlegger av Jeitinho — fransk-brasiliansk gründer, arrangementsprodusent og flerspråklig guide.",
+      longBio:
+        "Rafael, grunnleggeren av Jeitinho, er en fransk-brasiliansk gründer, arrangementsprodusent, flerspråklig guide og concierge med spesialisering på Rio de Janeiro. Han deler tiden sin mellom Rio de Janeiro (seks måneder i året) og Paris (seks måneder i året), følger opp reisende før, under og etter oppholdet, og leder den redaksjonelle linjen i mediet.",
+    },
+  },
 };

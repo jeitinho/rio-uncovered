@@ -20,6 +20,8 @@ const ERRORS: Record<Locale, { notFoundEyebrow: string; notFoundTitle: [string, 
   it: { notFoundEyebrow: "Errore 404", notFoundTitle: ["Questa pagina ", "non esiste."], notFoundBody: "Potrebbe essere stata spostata, oppure l'indirizzo non è corretto.", home: "Torna alla home", errorEyebrow: "Ops", errorTitle: ["Questa pagina ", "non si è caricata."], errorBody: "Un piccolo imprevisto da parte nostra. Riprova o torna alla home.", retry: "Riprova", homeShort: "Home" },
   de: { notFoundEyebrow: "Fehler 404", notFoundTitle: ["Diese Seite ", "gibt es nicht."], notFoundBody: "Vielleicht wurde sie verschoben, oder die Adresse ist falsch.", home: "Zurück zur Startseite", errorEyebrow: "Hoppla", errorTitle: ["Diese Seite ", "wurde nicht geladen."], errorBody: "Ein kleines Problem auf unserer Seite. Versuchen Sie es erneut oder kehren Sie zur Startseite zurück.", retry: "Erneut versuchen", homeShort: "Startseite" },
   ru: { notFoundEyebrow: "Ошибка 404", notFoundTitle: ["Такой страницы ", "не существует."], notFoundBody: "Возможно, её перенесли или адрес указан неверно.", home: "На главную", errorEyebrow: "Упс", errorTitle: ["Страница ", "не загрузилась."], errorBody: "Небольшая заминка с нашей стороны. Попробуйте ещё раз или вернитесь на главную.", retry: "Повторить", homeShort: "Главная" },
+  nl: { notFoundEyebrow: "Fout 404", notFoundTitle: ["Deze pagina ", "bestaat niet."], notFoundBody: "Misschien is de pagina verplaatst, of klopt het adres niet.", home: "Terug naar de homepage", errorEyebrow: "Oeps", errorTitle: ["Deze pagina ", "is niet geladen."], errorBody: "Een klein foutje aan onze kant. Probeer het opnieuw of ga terug naar de homepage.", retry: "Opnieuw proberen", homeShort: "Home" },
+  no: { notFoundEyebrow: "Feil 404", notFoundTitle: ["Denne siden ", "finnes ikke."], notFoundBody: "Den kan ha blitt flyttet, eller så er adressen feil.", home: "Tilbake til forsiden", errorEyebrow: "Oi", errorTitle: ["Denne siden ", "ble ikke lastet inn."], errorBody: "En liten feil hos oss. Prøv igjen, eller gå tilbake til forsiden.", retry: "Prøv igjen", homeShort: "Hjem" },
 };
 
 function usePathLocale(): Locale {
@@ -104,12 +106,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@context": "https://schema.org",
           "@type": "Organization",
           name: "Jeitinho Blog",
-          description: "Rio de Janeiro guides, tips and interviews written by locals — in French, English, Spanish, Portuguese, Italian, German and Russian.",
+          description: "Rio de Janeiro guides, tips and interviews written by locals — in French, English, Spanish, Portuguese, Italian, German, Russian, Dutch and Norwegian.",
           url: "https://blog.jeitinho.fr",
           email: "blog@jeitinho.fr",
           sameAs: ["https://www.instagram.com/jeitinho.fr", "https://jeitinho.fr"],
           areaServed: "Rio de Janeiro, Brazil",
-          knowsLanguage: ["fr", "en", "es", "pt-BR", "it", "de", "ru"],
+          knowsLanguage: ["fr", "en", "es", "pt-BR", "it", "de", "ru", "nl", "nb"],
         }),
       },
     ],

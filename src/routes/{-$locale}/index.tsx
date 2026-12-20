@@ -18,19 +18,21 @@ import { MANUEL_PRICE_LABEL } from "@/i18n/common";
 import { ArrowRight, BookOpen, MessageCircle, Users } from "lucide-react";
 
 const SEO: Record<Locale, { title: string; description: string }> = {
-  fr: { title: "Jeitinho — Le blog sur Rio de Janeiro, écrit par des locaux", description: "Conseils, histoires, interviews et carnet d'adresses sur Rio de Janeiro. Écrit par des locaux passionnés, en sept langues." },
-  en: { title: "Jeitinho — The Rio de Janeiro blog, written by locals", description: "Tips, stories, interviews and a little black book of addresses for Rio de Janeiro. Written by passionate locals, in seven languages." },
-  es: { title: "Jeitinho — El blog sobre Río de Janeiro, escrito por locales", description: "Consejos, historias, entrevistas y agenda de direcciones sobre Río de Janeiro. Escrito por locales apasionados, en siete idiomas." },
-  pt: { title: "Jeitinho — O blog sobre o Rio de Janeiro, escrito por quem mora aqui", description: "Dicas, histórias, entrevistas e caderneta de endereços do Rio de Janeiro. Escrito por locais apaixonados, em sete idiomas." },
-  it: { title: "Jeitinho — Il blog su Rio de Janeiro, scritto da chi ci vive", description: "Consigli, storie, interviste e indirizzi su Rio de Janeiro. Scritto da gente del posto appassionata, in sette lingue." },
-  de: { title: "Jeitinho — Der Blog über Rio de Janeiro, geschrieben von Einheimischen", description: "Tipps, Geschichten, Interviews und Adressen für Rio de Janeiro. Geschrieben von leidenschaftlichen Einheimischen, in sieben Sprachen." },
-  ru: { title: "Jeitinho — блог о Рио-де-Жанейро от местных жителей", description: "Советы, истории, интервью и проверенные адреса Рио-де-Жанейро. Пишут влюблённые в город местные жители — на семи языках." },
+  fr: { title: "Jeitinho — Le blog sur Rio de Janeiro, écrit par des locaux", description: "Conseils, histoires, interviews et carnet d'adresses sur Rio de Janeiro. Écrit par des locaux passionnés, en neuf langues." },
+  en: { title: "Jeitinho — The Rio de Janeiro blog, written by locals", description: "Tips, stories, interviews and a little black book of addresses for Rio de Janeiro. Written by passionate locals, in nine languages." },
+  es: { title: "Jeitinho — El blog sobre Río de Janeiro, escrito por locales", description: "Consejos, historias, entrevistas y agenda de direcciones sobre Río de Janeiro. Escrito por locales apasionados, en nueve idiomas." },
+  pt: { title: "Jeitinho — O blog sobre o Rio de Janeiro, escrito por quem mora aqui", description: "Dicas, histórias, entrevistas e caderneta de endereços do Rio de Janeiro. Escrito por locais apaixonados, em nove idiomas." },
+  it: { title: "Jeitinho — Il blog su Rio de Janeiro, scritto da chi ci vive", description: "Consigli, storie, interviste e indirizzi su Rio de Janeiro. Scritto da gente del posto appassionata, in nove lingue." },
+  de: { title: "Jeitinho — Der Blog über Rio de Janeiro, geschrieben von Einheimischen", description: "Tipps, Geschichten, Interviews und Adressen für Rio de Janeiro. Geschrieben von leidenschaftlichen Einheimischen, in neun Sprachen." },
+  ru: { title: "Jeitinho — блог о Рио-де-Жанейро от местных жителей", description: "Советы, истории, интервью и проверенные адреса Рио-де-Жанейро. Пишут влюблённые в город местные жители — на девяти языках." },
+  nl: { title: "Jeitinho — De blog over Rio de Janeiro, geschreven door locals", description: "Tips, verhalen, interviews en de beste adressen in Rio de Janeiro. Geschreven door gepassioneerde locals, in negen talen." },
+  no: { title: "Jeitinho — Bloggen om Rio de Janeiro, skrevet av lokale", description: "Tips, historier, intervjuer og de beste adressene i Rio de Janeiro. Skrevet av engasjerte lokale, på ni språk." },
 };
 
 const dict = {
   fr: {
     heroAlt: "Rio de Janeiro au coucher du soleil", h1: "Rio de Janeiro ", h1Em: "raconté par des locaux.",
-    lead: "Conseils, histoires, reviews, interviews et carnet d'adresses. Le guide de référence sur Rio, en sept langues.",
+    lead: "Conseils, histoires, reviews, interviews et carnet d'adresses. Le guide de référence sur Rio, en neuf langues.",
     pillars: [
       { title: "Conseils & guides", text: "Guides détaillés, itinéraires testés, conseils pratiques. Tout ce qu'on aurait aimé lire avant notre premier séjour." },
       { title: "Histoires & interviews", text: "Rencontres avec des cariocas, portraits d'artisans, histoires de quartiers. Rio par celles et ceux qui la font." },
@@ -45,7 +47,7 @@ const dict = {
   },
   en: {
     heroAlt: "Rio de Janeiro at sunset", h1: "Rio de Janeiro, ", h1Em: "told by locals.",
-    lead: "Tips, stories, reviews, interviews and a little black book of addresses. The go-to guide to Rio, in seven languages.",
+    lead: "Tips, stories, reviews, interviews and a little black book of addresses. The go-to guide to Rio, in nine languages.",
     pillars: [
       { title: "Tips & guides", text: "In-depth guides, tried-and-tested itineraries, practical advice. Everything we wish we'd read before our first trip." },
       { title: "Stories & interviews", text: "Meetings with cariocas, portraits of craftspeople, neighborhood stories. Rio through the people who make it." },
@@ -60,7 +62,7 @@ const dict = {
   },
   es: {
     heroAlt: "Río de Janeiro al atardecer", h1: "Río de Janeiro, ", h1Em: "contado por locales.",
-    lead: "Consejos, historias, reseñas, entrevistas y agenda de direcciones. La guía de referencia sobre Río, en siete idiomas.",
+    lead: "Consejos, historias, reseñas, entrevistas y agenda de direcciones. La guía de referencia sobre Río, en nueve idiomas.",
     pillars: [
       { title: "Consejos y guías", text: "Guías detalladas, itinerarios probados, consejos prácticos. Todo lo que nos habría gustado leer antes de nuestro primer viaje." },
       { title: "Historias y entrevistas", text: "Encuentros con cariocas, retratos de artesanos, historias de barrio. Río contada por quienes la hacen." },
@@ -75,7 +77,7 @@ const dict = {
   },
   pt: {
     heroAlt: "Rio de Janeiro ao pôr do sol", h1: "O Rio de Janeiro ", h1Em: "contado por quem mora aqui.",
-    lead: "Dicas, histórias, reviews, entrevistas e caderneta de endereços. O guia de referência sobre o Rio, em sete idiomas.",
+    lead: "Dicas, histórias, reviews, entrevistas e caderneta de endereços. O guia de referência sobre o Rio, em nove idiomas.",
     pillars: [
       { title: "Dicas & guias", text: "Guias detalhados, roteiros testados, dicas práticas. Tudo o que a gente gostaria de ter lido antes da primeira viagem." },
       { title: "Histórias & entrevistas", text: "Encontros com cariocas, retratos de artesãos, histórias de bairro. O Rio por quem faz o Rio." },
@@ -90,7 +92,7 @@ const dict = {
   },
   it: {
     heroAlt: "Rio de Janeiro al tramonto", h1: "Rio de Janeiro ", h1Em: "raccontata da chi ci vive.",
-    lead: "Consigli, storie, recensioni, interviste e indirizzi. La guida di riferimento su Rio, in sette lingue.",
+    lead: "Consigli, storie, recensioni, interviste e indirizzi. La guida di riferimento su Rio, in nove lingue.",
     pillars: [
       { title: "Consigli & guide", text: "Guide dettagliate, itinerari collaudati, consigli pratici. Tutto quello che avremmo voluto leggere prima del nostro primo viaggio." },
       { title: "Storie & interviste", text: "Incontri con i cariocas, ritratti di artigiani, storie di quartiere. Rio raccontata da chi la fa vivere." },
@@ -105,7 +107,7 @@ const dict = {
   },
   de: {
     heroAlt: "Rio de Janeiro bei Sonnenuntergang", h1: "Rio de Janeiro, ", h1Em: "erzählt von Einheimischen.",
-    lead: "Tipps, Geschichten, Erfahrungsberichte, Interviews und Adressen. Der Referenz-Guide für Rio, in sieben Sprachen.",
+    lead: "Tipps, Geschichten, Erfahrungsberichte, Interviews und Adressen. Der Referenz-Guide für Rio, in neun Sprachen.",
     pillars: [
       { title: "Tipps & Guides", text: "Ausführliche Guides, erprobte Reiserouten, praktische Tipps. Alles, was wir vor unserer ersten Reise gern gelesen hätten." },
       { title: "Geschichten & Interviews", text: "Begegnungen mit Cariocas, Porträts von Kunsthandwerkern, Geschichten aus den Vierteln. Rio, erzählt von den Menschen, die es ausmachen." },
@@ -120,7 +122,7 @@ const dict = {
   },
   ru: {
     heroAlt: "Рио-де-Жанейро на закате", h1: "Рио-де-Жанейро ", h1Em: "глазами местных.",
-    lead: "Советы, истории, отзывы, интервью и проверенные адреса. Главный гид по Рио — на семи языках.",
+    lead: "Советы, истории, отзывы, интервью и проверенные адреса. Главный гид по Рио — на девяти языках.",
     pillars: [
       { title: "Советы и гиды", text: "Подробные гиды, проверенные маршруты, практические советы. Всё, что мы хотели бы прочитать перед своей первой поездкой." },
       { title: "Истории и интервью", text: "Встречи с кариоками, портреты мастеров, истории районов. Рио глазами тех, кто его создаёт." },
@@ -132,6 +134,36 @@ const dict = {
     recentEyebrow: "Новое", recentTitle: ["Последние ", "статьи."],
     popularEyebrow: "Популярное", popularTitle: ["Самое ", "читаемое."],
     guidesEyebrow: "Основные гиды", guidesTitle: ["Большие ", "гиды."],
+  },
+  nl: {
+    heroAlt: "Rio de Janeiro bij zonsondergang", h1: "Rio de Janeiro, ", h1Em: "verteld door locals.",
+    lead: "Tips, verhalen, reviews, interviews en de beste adressen. Dé gids voor Rio, in negen talen.",
+    pillars: [
+      { title: "Tips & gidsen", text: "Uitgebreide gidsen, geteste routes, praktische tips. Alles wat we graag hadden gelezen vóór onze eerste reis." },
+      { title: "Verhalen & interviews", text: "Ontmoetingen met cariocas, portretten van ambachtslieden, verhalen uit de wijken. Rio door de ogen van de mensen die de stad maken." },
+      { title: "Reviews & partnerschappen", text: "Restaurants, hotels, ervaringen: onze eerlijke mening, zonder mooipraterij. Partnerschappen vermelden we altijd." },
+    ],
+    manuelEyebrow: "Digitale gids", manuelBody: "De digitale gids om je verblijf in Rio de Janeiro voor te bereiden en er volop van te genieten.", manuelCta: "Koop het Manuel",
+    featuredEyebrow: "Uitgelicht", featuredTitle: ["Onze ", "must-reads."], allArticles: "Alle artikelen",
+    exploreEyebrow: "Ontdekken", exploreTitle: ["Per ", "thema."], allCategories: (n: number) => `Alle ${n} categorieën`,
+    recentEyebrow: "Nieuw", recentTitle: ["Nieuwste ", "artikelen."],
+    popularEyebrow: "Populair", popularTitle: ["Meest ", "gelezen."],
+    guidesEyebrow: "Basisgidsen", guidesTitle: ["De ", "grote gidsen."],
+  },
+  no: {
+    heroAlt: "Rio de Janeiro i solnedgang", h1: "Rio de Janeiro, ", h1Em: "fortalt av lokale.",
+    lead: "Tips, historier, anmeldelser, intervjuer og de beste adressene. Den store guiden til Rio, på ni språk.",
+    pillars: [
+      { title: "Tips og guider", text: "Grundige guider, utprøvde reiseruter, praktiske råd. Alt vi skulle ønske vi hadde lest før vår første tur." },
+      { title: "Historier og intervjuer", text: "Møter med cariocas, portretter av håndverkere, historier fra nabolagene. Rio sett gjennom menneskene som skaper byen." },
+      { title: "Anmeldelser og samarbeid", text: "Restauranter, hoteller, opplevelser: våre ærlige meninger, uten smisk. Samarbeid er alltid tydelig merket." },
+    ],
+    manuelEyebrow: "Digital guide", manuelBody: "Den digitale guiden som hjelper deg å forberede og nyte oppholdet ditt i Rio de Janeiro.", manuelCta: "Kjøp Manuel",
+    featuredEyebrow: "Utvalgt", featuredTitle: ["Våre ", "favoritter."], allArticles: "Alle artikler",
+    exploreEyebrow: "Utforsk", exploreTitle: ["Etter ", "tema."], allCategories: (n: number) => `Alle ${n} kategorier`,
+    recentEyebrow: "Nytt", recentTitle: ["Siste ", "artikler."],
+    popularEyebrow: "Populært", popularTitle: ["Mest ", "lest."],
+    guidesEyebrow: "Hovedguider", guidesTitle: ["De ", "store guidene."],
   },
 };
 

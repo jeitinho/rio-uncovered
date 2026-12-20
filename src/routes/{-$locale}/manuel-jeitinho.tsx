@@ -10,17 +10,19 @@ import { useDict } from "@/i18n/t";
 import { localeFromParams, localeLinks, localizedUrl, ogLocaleMeta } from "@/i18n/seo";
 import { MANUEL_PRICE_LABEL } from "@/i18n/common";
 
-// Les sept langues du Manuel, chacune écrite dans sa propre langue.
-const LANGUAGES = "Français, English, Español, Português, Italiano, Deutsch, Русский";
+// Les neuf langues du Manuel, chacune écrite dans sa propre langue.
+const LANGUAGES = "Français, English, Español, Português, Italiano, Deutsch, Русский, Nederlands, Norsk";
 
 const SEO: Record<Locale, { title: string; description: string }> = {
-  fr: { title: "Le Manuel JEITINHO — Le guide de Rio de Janeiro (79 pages)", description: "Le guide numérique de Rio écrit par une équipe locale : quartiers, sécurité, plages, sorties, itinéraires. 79 pages en 7 langues, accès 12 mois, 30 €." },
-  en: { title: "The Manuel JEITINHO — The Rio de Janeiro guide (79 pages)", description: "The digital guide to Rio written by a local team: neighborhoods, safety, beaches, nightlife, itineraries. 79 pages in 7 languages, 12-month access, €30." },
-  es: { title: "El Manuel JEITINHO — La guía de Río de Janeiro (79 páginas)", description: "La guía digital de Río escrita por un equipo local: barrios, seguridad, playas, salidas, itinerarios. 79 páginas en 7 idiomas, acceso 12 meses, 30 €." },
-  pt: { title: "O Manuel JEITINHO — O guia do Rio de Janeiro (79 páginas)", description: "O guia digital do Rio escrito por uma equipe local: bairros, segurança, praias, saídas, roteiros. 79 páginas em 7 idiomas, acesso por 12 meses, € 30." },
-  it: { title: "Il Manuel JEITINHO — La guida di Rio de Janeiro (79 pagine)", description: "La guida digitale di Rio scritta da un team locale: quartieri, sicurezza, spiagge, serate, itinerari. 79 pagine in 7 lingue, accesso 12 mesi, 30 €." },
-  de: { title: "Das Manuel JEITINHO — Der Guide für Rio de Janeiro (79 Seiten)", description: "Der digitale Rio-Guide von einem Team vor Ort: Viertel, Sicherheit, Strände, Ausgehen, Reiserouten. 79 Seiten in 7 Sprachen, 12 Monate Zugang, 30 €." },
-  ru: { title: "Manuel JEITINHO — гид по Рио-де-Жанейро (79 страниц)", description: "Цифровой гид по Рио от местной команды: районы, безопасность, пляжи, ночная жизнь, маршруты. 79 страниц на 7 языках, доступ на 12 месяцев, 30 €." },
+  fr: { title: "Le Manuel JEITINHO — Le guide de Rio de Janeiro (79 pages)", description: "Le guide numérique de Rio écrit par une équipe locale : quartiers, sécurité, plages, sorties, itinéraires. 79 pages en 9 langues, accès 12 mois, 30 €." },
+  en: { title: "The Manuel JEITINHO — The Rio de Janeiro guide (79 pages)", description: "The digital guide to Rio written by a local team: neighborhoods, safety, beaches, nightlife, itineraries. 79 pages in 9 languages, 12-month access, €30." },
+  es: { title: "El Manuel JEITINHO — La guía de Río de Janeiro (79 páginas)", description: "La guía digital de Río escrita por un equipo local: barrios, seguridad, playas, salidas, itinerarios. 79 páginas en 9 idiomas, acceso 12 meses, 30 €." },
+  pt: { title: "O Manuel JEITINHO — O guia do Rio de Janeiro (79 páginas)", description: "O guia digital do Rio escrito por uma equipe local: bairros, segurança, praias, saídas, roteiros. 79 páginas em 9 idiomas, acesso por 12 meses, € 30." },
+  it: { title: "Il Manuel JEITINHO — La guida di Rio de Janeiro (79 pagine)", description: "La guida digitale di Rio scritta da un team locale: quartieri, sicurezza, spiagge, serate, itinerari. 79 pagine in 9 lingue, accesso 12 mesi, 30 €." },
+  de: { title: "Das Manuel JEITINHO — Der Guide für Rio de Janeiro (79 Seiten)", description: "Der digitale Rio-Guide von einem Team vor Ort: Viertel, Sicherheit, Strände, Ausgehen, Reiserouten. 79 Seiten in 9 Sprachen, 12 Monate Zugang, 30 €." },
+  ru: { title: "Manuel JEITINHO — гид по Рио-де-Жанейро (79 страниц)", description: "Цифровой гид по Рио от местной команды: районы, безопасность, пляжи, ночная жизнь, маршруты. 79 страниц на 9 языках, доступ на 12 месяцев, 30 €." },
+  nl: { title: "Het Manuel JEITINHO — De gids voor Rio de Janeiro (79 pagina's)", description: "De digitale gids voor Rio, geschreven door een lokaal team: wijken, veiligheid, stranden, uitgaan, routes. 79 pagina's in 9 talen, 12 maanden toegang, € 30." },
+  no: { title: "Manuel JEITINHO — Guiden til Rio de Janeiro (79 sider)", description: "Den digitale Rio-guiden skrevet av et lokalt team: bydeler, sikkerhet, strender, uteliv, reiseruter. 79 sider på 9 språk, 12 måneders tilgang, 30 €." },
 };
 
 const dict = {
@@ -72,6 +74,20 @@ const dict = {
     intro: "Manuel написан командой, которая живёт в Рио. Он поможет понять город ещё до приезда: выбрать район, разобраться с транспортом, обойти ловушки, найти хорошие пляжи, рестораны и вечеринки.",
     tocTitle: "Содержание", back: "← К статьям",
     toc: ["Подготовка к поездке", "Как понять Рио и передвигаться по нему", "Районы — один за другим", "Фавелы: что важно знать", "Как выбрать пляж", "Есть как кариока", "Ночной Рио", "Впечатления и экскурсии", "Продолжить путь на северо-восток", "Практическая информация", "Готовые маршруты (3, 5 и 7 дней)", "Чек-листы и бонусы"],
+  },
+  nl: {
+    eyebrow: "DE JEITINHO-GIDS", lead: "Alles wat we graag hadden geweten voordat we in Rio aankwamen, gebundeld in één gids.",
+    facts: (price: string) => `79 pagina's · ${LANGUAGES} · 12 maanden toegang · ${price}`, cta: "Ontdek het Manuel", reader: "Heb je al een toegangscode? Open het Manuel",
+    intro: "Het Manuel is geschreven door een team dat in Rio woont en helpt je de stad te begrijpen nog voordat je er voet aan wal zet: de juiste wijk kiezen, je verplaatsen, valkuilen vermijden, de leukste stranden, de beste restaurants en de mooiste avonden vinden.",
+    tocTitle: "Inhoud", back: "← Terug naar de artikelen",
+    toc: ["Je reis voorbereiden", "Rio begrijpen en je verplaatsen", "De wijken, één voor één", "Favela's: de context die je moet kennen", "Je strand kiezen", "Eten als een carioca", "Rio bij nacht", "Belevenissen en uitstapjes", "Doorreizen naar de Nordeste", "Praktische info", "Kant-en-klare routes (3, 5 en 7 dagen)", "Checklists en extra's"],
+  },
+  no: {
+    eyebrow: "JEITINHO-GUIDEN", lead: "Alt vi skulle ønske vi visste før vi kom til Rio, samlet i én guide.",
+    facts: (price: string) => `79 sider · ${LANGUAGES} · 12 måneders tilgang · ${price}`, cta: "Oppdag Manuel", reader: "Har du allerede en tilgangskode? Åpne Manuel",
+    intro: "Manuel er skrevet av et team som bor i Rio, og hjelper deg å forstå byen før du setter din fot der: velge bydel, komme deg rundt, unngå fellene, finne de riktige strendene, de beste restaurantene og de beste kveldene ute.",
+    tocTitle: "Innhold", back: "← Tilbake til artiklene",
+    toc: ["Forberede reisen", "Forstå Rio og komme seg rundt", "Bydelene, én etter én", "Favelaer: konteksten du bør kjenne til", "Velge strand", "Spise som en carioca", "Rio om natten", "Opplevelser og utflukter", "Reise videre til Nordeste", "Praktisk informasjon", "Ferdige reiseruter (3, 5 og 7 dager)", "Sjekklister og bonuser"],
   },
 };
 

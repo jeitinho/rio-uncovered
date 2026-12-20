@@ -9,6 +9,8 @@ const dict = {
   it: { title: "I nostri consigli migliori, ", titleEm: "direttamente nella tua casella.", body: "Una lettera al mese con un indirizzo segreto, un itinerario, una guida. Zero spam, mai.", placeholder: "tua@email.com", aria: "La tua email", cta: "Iscriviti" },
   de: { title: "Unsere besten Tipps, ", titleEm: "direkt in Ihr Postfach.", body: "Ein monatlicher Brief mit einer Geheimadresse, einer Reiseroute, einem Guide. Kein Spam, niemals.", placeholder: "ihre@email.de", aria: "Ihre E-Mail-Adresse", cta: "Abonnieren" },
   ru: { title: "Лучшие советы — ", titleEm: "прямо в вашу почту.", body: "Раз в месяц — письмо с секретным адресом, маршрутом и гидом. Никакого спама.", placeholder: "vash@email.com", aria: "Ваш email", cta: "Подписаться" },
+  nl: { title: "Onze beste tips, ", titleEm: "rechtstreeks in je inbox.", body: "Eén keer per maand een brief met een geheim adresje, een route en een gids. Nul spam, beloofd.", placeholder: "jij@email.com", aria: "Je e-mailadres", cta: "Inschrijven" },
+  no: { title: "Våre beste tips, ", titleEm: "rett i innboksen din.", body: "Et månedlig brev med en hemmelig adresse, en reiserute og en guide. Null spam, aldri.", placeholder: "deg@epost.no", aria: "E-postadressen din", cta: "Abonner" },
 };
 
 export function Newsletter({ compact = false }: { compact?: boolean }) {

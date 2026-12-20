@@ -18,6 +18,8 @@ const dict = {
   it: { titleSuffix: "Autore Jeitinho", language: "Lingua", website: "Sito", signature: "Firma", articles: ["I suoi ", "articoli."], none: "Ancora nessun articolo pubblicato.", back: "← Tutto il team", notFoundEyebrow: "Errore 404", notFound: "Autore non trovato." },
   de: { titleSuffix: "Jeitinho-Autor", language: "Sprache", website: "Website", signature: "Beiträge", articles: ["Alle ", "Artikel."], none: "Noch keine Artikel veröffentlicht.", back: "← Das ganze Team", notFoundEyebrow: "Fehler 404", notFound: "Autor nicht gefunden." },
   ru: { titleSuffix: "автор Jeitinho", language: "Язык", website: "Сайт", signature: "Публикации", articles: ["Статьи ", "автора."], none: "Пока нет опубликованных статей.", back: "← Вся команда", notFoundEyebrow: "Ошибка 404", notFound: "Автор не найден." },
+  nl: { titleSuffix: "Schrijver bij Jeitinho", language: "Taal", website: "Website", signature: "Artikelen", articles: ["Alle ", "artikelen."], none: "Nog geen artikelen gepubliceerd.", back: "← Het hele team", notFoundEyebrow: "Fout 404", notFound: "Schrijver niet gevonden." },
+  no: { titleSuffix: "Skribent i Jeitinho", language: "Språk", website: "Nettsted", signature: "Artikler", articles: ["Alle ", "artikler."], none: "Ingen artikler publisert ennå.", back: "← Hele teamet", notFoundEyebrow: "Feil 404", notFound: "Fant ikke skribenten." },
 };
 
 function AuthorNotFound() {

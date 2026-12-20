@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useDict } from "@/i18n/t";
 
-const TITLE = { fr: "Sommaire", en: "Contents", es: "Índice", pt: "Sumário", it: "Indice", de: "Inhalt", ru: "Содержание" };
+const TITLE = { fr: "Sommaire", en: "Contents", es: "Índice", pt: "Sumário", it: "Indice", de: "Inhalt", ru: "Содержание", nl: "Inhoud", no: "Innhold" };
 
 interface TocItem { id: string; text: string; level: 2 | 3 }
 

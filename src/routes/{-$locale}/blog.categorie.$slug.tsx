@@ -21,6 +21,8 @@ const dict = {
   it: { eyebrow: "Categoria", empty: "Nuovi articoli in arrivo in questa categoria.", alsoEyebrow: "Esplora anche", others: ["Altre ", "categorie."] },
   de: { eyebrow: "Kategorie", empty: "In dieser Kategorie erscheinen bald neue Artikel.", alsoEyebrow: "Weiter entdecken", others: ["Weitere ", "Kategorien."] },
   ru: { eyebrow: "Раздел", empty: "Скоро в этом разделе появятся новые статьи.", alsoEyebrow: "Смотрите также", others: ["Другие ", "разделы."] },
+  nl: { eyebrow: "Categorie", empty: "Binnenkort verschijnen er nieuwe artikelen in deze categorie.", alsoEyebrow: "Ontdek ook", others: ["Andere ", "categorieën."] },
+  no: { eyebrow: "Kategori", empty: "Nye artikler i denne kategorien kommer snart.", alsoEyebrow: "Utforsk også", others: ["Andre ", "kategorier."] },
 };
 
 export const Route = createFileRoute("/{-$locale}/blog/categorie/$slug")({

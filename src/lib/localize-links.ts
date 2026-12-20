@@ -1,7 +1,7 @@
 // Réécrit les liens d'un fragment HTML (corps d'article, liens automatiques) vers la
 // langue du lecteur : /blog/… → /en/blog/… quand l'article cible existe en anglais,
 // https://jeitinho.fr/… → https://jeitinho.fr/en/… (le site de la conciergerie est
-// disponible dans les 7 langues).
+// disponible dans les 9 langues).
 import { hasTranslation } from "@/content/i18n/articles";
 import { localizedPath, type Locale } from "@/i18n/locale";
 
