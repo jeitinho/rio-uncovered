@@ -1,6 +1,6 @@
 import { useParams } from "@tanstack/react-router";
 
-export const LOCALES = ["en", "es", "pt", "it", "de", "ru"] as const;
+export const LOCALES = ["en", "es", "pt", "it", "de", "ru", "nl", "no"] as const;
 export type NonDefaultLocale = (typeof LOCALES)[number];
 export type Locale = "fr" | NonDefaultLocale;
 export const DEFAULT_LOCALE: "fr" = "fr";
@@ -16,6 +16,8 @@ export const LOCALE_LABELS: Record<Locale, string> = {
   it: "Italiano",
   de: "Deutsch",
   ru: "Русский",
+  nl: "Nederlands",
+  no: "Norsk",
 };
 
 export const LOCALE_FLAGS: Record<Locale, string> = {
@@ -26,9 +28,11 @@ export const LOCALE_FLAGS: Record<Locale, string> = {
   it: "🇮🇹",
   de: "🇩🇪",
   ru: "🇷🇺",
+  nl: "🇳🇱",
+  no: "🇳🇴",
 };
 
-// BCP 47 tags for <html lang>, hreflang, and Schema.org — pt maps to Brazilian Portuguese.
+// BCP 47 tags for <html lang>, hreflang, and Schema.org — pt maps to Brazilian Portuguese, no to Norwegian Bokmål.
 export const LOCALE_HTML_TAG: Record<Locale, string> = {
   fr: "fr",
   en: "en",
@@ -37,6 +41,8 @@ export const LOCALE_HTML_TAG: Record<Locale, string> = {
   it: "it",
   de: "de",
   ru: "ru",
+  nl: "nl",
+  no: "nb",
 };
 
 export function isLocale(value: string | undefined | null): value is NonDefaultLocale {

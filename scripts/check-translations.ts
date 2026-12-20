@@ -9,7 +9,7 @@ import { readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = join(import.meta.dir, "..", "src", "content");
-const LOCALES = ["en", "es", "pt", "it", "de", "ru"];
+const LOCALES = ["en", "es", "pt", "it", "de", "ru", "nl", "no"];
 
 type Any = Record<string, any>;
 const errors: string[] = [];

@@ -20,6 +20,8 @@ const OG_LOCALE: Record<Locale, string> = {
   it: "it_IT",
   de: "de_DE",
   ru: "ru_RU",
+  nl: "nl_NL",
+  no: "nb_NO",
 };
 
 /** `og:locale` + `og:locale:alternate` tags for a page rendered in `locale` and available in `available`. */
