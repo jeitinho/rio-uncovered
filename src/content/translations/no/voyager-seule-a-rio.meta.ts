@@ -9,7 +9,7 @@ export const meta: ArticleMetaTranslation = {
   "relatedServices": [
     {
       "label": "Jeitinho-assistanse",
-      "description": "Et problem, et spørsmål, trenger du en kontakt du kan stole på der nede? Vi oppretter en assistansesak for 10 € og hjelper deg videre, på engelsk."
+      "description": "Et problem, et spørsmål, trenger du en kontakt du kan stole på der nede? Vi oppretter en assistansesak for 10 € og hjelper deg videre."
     }
   ]
 };

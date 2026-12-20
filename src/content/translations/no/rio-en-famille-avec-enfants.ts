@@ -137,7 +137,7 @@ export const sections: SectionTranslation[] = [
   },
   {
     "type": "p",
-    "text": "Enten det er for å sette sammen et program som passer barnas alder, finne gode kontakter (barnevakt en gang iblant, organiserte aktiviteter) eller bare ha noen å snakke med på engelsk hvis du lurer på noe, er det bare å ta kontakt med oss før eller under oppholdet."
+    "text": "Enten det er for å sette sammen et program som passer barnas alder, finne gode kontakter (barnevakt en gang iblant, organiserte aktiviteter) eller bare ha noen å snakke med hvis du lurer på noe, er det bare å ta kontakt med oss før eller under oppholdet."
   },
   {
     "type": "conseil",

@@ -137,7 +137,7 @@ export const sections: SectionTranslation[] = [
   },
   {
     "type": "p",
-    "text": "Of het nu is om een programma samen te stellen dat past bij de leeftijd van je kinderen, goede contacten te vinden (af en toe oppas, begeleide activiteiten) of gewoon een aanspreekpunt in het Engels te hebben als je een vraag hebt: neem gerust contact met ons op, vóór of tijdens je reis."
+    "text": "Of het nu is om een programma samen te stellen dat past bij de leeftijd van je kinderen, goede contacten te vinden (af en toe oppas, begeleide activiteiten) of gewoon een aanspreekpunt te hebben als je een vraag hebt: neem gerust contact met ons op, vóór of tijdens je reis."
   },
   {
     "type": "conseil",

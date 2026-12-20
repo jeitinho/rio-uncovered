@@ -9,7 +9,7 @@ export const meta: ArticleMetaTranslation = {
   "relatedServices": [
     {
       "label": "Jeitinho-assistentie",
-      "description": "Een probleem, een vraag, een betrouwbaar contact ter plekke nodig? We openen je assistentiedossier voor 10 € en helpen je verder, in het Engels."
+      "description": "Een probleem, een vraag, een betrouwbaar contact ter plekke nodig? We openen je assistentiedossier voor 10 € en helpen je verder."
     }
   ]
 };
