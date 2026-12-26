@@ -89,6 +89,7 @@ import { article as prainhaGrumari } from "./articles/prainha-grumari-plages-sau
 // Publication agent — décembre 2026
 import { article as arriverAeroport } from "./articles/arriver-a-rio-aeroport";
 import { article as copacabanaHauteSaison } from "./articles/copacabana-haute-saison";
+import { article as christRedempteurCorcovado } from "./articles/christ-redempteur-corcovado";
 
 export const ARTICLES: Article[] = [
   pagode,
@@ -173,6 +174,7 @@ export const ARTICLES: Article[] = [
   prainhaGrumari,
   arriverAeroport,
   copacabanaHauteSaison,
+  christRedempteurCorcovado,
 ];
 
 export function getAllArticles(): Article[] {
